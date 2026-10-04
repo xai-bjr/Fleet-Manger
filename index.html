@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Capital Ride Fleet Management System — a production-oriented desktop fleet, rental, finance, customer, and maintenance management platform." />
+  <meta name="theme-color" content="#07111f" />
+  <title>Capital Ride — Fleet Management System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-shell">
+    <div class="noise"></div>
+
+    <header class="topbar" id="top">
+      <a href="#top" class="brand" aria-label="Capital Ride home">
+        <span class="brand-mark">CR</span>
+        <span>
+          <strong>CAPITAL RIDE</strong>
+          <small>Fleet Management System</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#overview">Overview</a>
+        <a href="#features">Features</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#tech">Technology</a>
+      </nav>
+
+      <a class="nav-cta" href="#github">GitHub-ready</a>
+    </header>
+
+    <main>
+      <section class="hero section" id="overview">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span></span> Enterprise Fleet Operations Platform</div>
+          <h1>From <em>rental booking</em> to fleet control.</h1>
+          <p class="hero-lead">
+            Capital Ride is a modular Python desktop system built to manage vehicles,
+            customers, rentals, finance, deposits, maintenance, compliance, and executive reporting
+            from a single operational workspace.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button primary" href="#features">Explore the system <span>↗</span></a>
+            <a class="button secondary" href="#architecture">See architecture</a>
+          </div>
+
+          <div class="hero-proof">
+            <div><strong>Python 3.10+</strong><span>Desktop application</span></div>
+            <div><strong>SQLite</strong><span>Transactional data layer</span></div>
+            <div><strong>ReportLab</strong><span>PDF reporting</span></div>
+          </div>
+        </div>
+
+        <div class="hero-stage reveal">
+          <div class="stage-grid"></div>
+          <div class="floating-label label-a">
+            <span class="status-dot"></span>
+            Fleet status
+            <strong>Live operations</strong>
+          </div>
+          <div class="floating-label label-b">
+            <span class="mini-icon">↗</span>
+            Revenue
+            <strong>Executive-ready</strong>
+          </div>
+
+          <div id="car-canvas" class="car-canvas" aria-label="Interactive 3D vehicle visualization"></div>
+
+          <div class="orbit-ring ring-one"></div>
+          <div class="orbit-ring ring-two"></div>
+
+          <div class="stage-caption">
+            <span>3D fleet object</span>
+            <span>Drag • Rotate • Scroll</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="metrics section">
+        <div class="metric-card reveal">
+          <span class="metric-icon">01</span>
+          <strong class="count" data-target="30">0</strong>
+          <span>integrated capabilities</span>
+        </div>
+        <div class="metric-card reveal">
+          <span class="metric-icon">02</span>
+          <strong class="count" data-target="6">0</strong>
+          <span>core data domains</span>
+        </div>
+        <div class="metric-card reveal">
+          <span class="metric-icon">03</span>
+          <strong class="count" data-target="5">0</strong>
+          <span>role profiles</span>
+        </div>
+        <div class="metric-card reveal">
+          <span class="metric-icon">04</span>
+          <strong class="count" data-target="1">0</strong>
+          <span>operational workspace</span>
+        </div>
+      </section>
+
+      <section class="section intro-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span></span> What I built</p>
+          <h2>A serious business application, not just a collection of forms.</h2>
+        </div>
+        <div class="intro-grid">
+          <p class="reveal">
+            The project applies Clean Architecture ideas, domain-oriented models, MVC-style views,
+            transaction-safe SQLite persistence, business validation, role-based access, maintenance
+            workflows, financial calculations, and professional document generation.
+          </p>
+          <p class="reveal">
+            The goal is to connect the everyday actions of a rental company — booking a car,
+            checking it out, returning it, assessing damage, recording maintenance, collecting payment,
+            and producing management reports — into one traceable workflow.
+          </p>
+        </div>
+      </section>
+
+      <section class="section feature-section" id="features">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow"><span></span> Core capabilities</p>
+          <h2>One platform. Six connected business domains.</h2>
+          <p>Each domain is designed around real operational decisions rather than isolated screens.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="feature-number">01</div>
+            <div class="feature-icon">🚗</div>
+            <h3>Fleet & Inventory</h3>
+            <p>Vehicle status, VIN/plate records, category-based pricing, mileage, fuel level, location, insurance, and registration compliance.</p>
+            <div class="tag-row"><span>Availability</span><span>Compliance</span><span>Odometer</span></div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-number">02</div>
+            <div class="feature-icon">👤</div>
+            <h3>Customers & Drivers</h3>
+            <p>Validated profiles, license expiry checks, age rules, blacklist controls, secondary drivers, notes, and rental history.</p>
+            <div class="tag-row"><span>Verification</span><span>Blacklist</span><span>History</span></div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-number">03</div>
+            <div class="feature-icon">📅</div>
+            <h3>Bookings & Rentals</h3>
+            <p>Date-driven booking workflows with overlap prevention, dynamic pricing, grace-period logic, late penalties, and reference generation.</p>
+            <div class="tag-row"><span>Calendar</span><span>Allocation</span><span>Late Fees</span></div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-number">04</div>
+            <div class="feature-icon">💳</div>
+            <h3>Finance & Deposits</h3>
+            <p>Ledger records, deposits, refunds, damage deductions, payment states, tax/fee configuration, operating expenses, and revenue KPIs.</p>
+            <div class="tag-row"><span>Ledger</span><span>Deposits</span><span>Invoices</span></div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-number">05</div>
+            <div class="feature-icon">🔧</div>
+            <h3>Maintenance & Incidents</h3>
+            <p>Preventative alerts, work orders, parts and labor costs, downtime, technician records, condition checks, and incident workflows.</p>
+            <div class="tag-row"><span>Work Orders</span><span>Alerts</span><span>Incidents</span></div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-number">06</div>
+            <div class="feature-icon">📊</div>
+            <h3>Executive Reporting</h3>
+            <p>Management dashboards, audit trails, user roles, financial summaries, operational exports, and professional ReportLab PDFs.</p>
+            <div class="tag-row"><span>CEO View</span><span>Audit</span><span>PDF</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section architecture-section" id="architecture">
+        <div class="architecture-copy reveal">
+          <p class="eyebrow"><span></span> Architecture</p>
+          <h2>Structured so the interface is not tangled with the business rules.</h2>
+          <p>
+            The application separates configuration, data access, domain models, UI views, and utility
+            services so that changes can be made without rewriting the entire application.
+          </p>
+
+          <div class="architecture-pills">
+            <span>Clean Architecture</span>
+            <span>DDD-inspired models</span>
+            <span>MVC views</span>
+            <span>SQLite transactions</span>
+            <span>Role-based security</span>
+            <span>PDF generation</span>
+          </div>
+        </div>
+
+        <div class="architecture-map reveal">
+          <div class="arch-node ui-node">
+            <small>Presentation</small>
+            <strong>Tkinter / ttk</strong>
+            <span>Views • Forms • Dashboard</span>
+          </div>
+          <div class="arch-arrow">↓</div>
+          <div class="arch-node domain-node">
+            <small>Domain</small>
+            <strong>Business Services</strong>
+            <span>Rental • Finance • Maintenance</span>
+          </div>
+          <div class="arch-arrow">↓</div>
+          <div class="arch-node data-node">
+            <small>Persistence</small>
+            <strong>SQLite</strong>
+            <span>Schema • FK • Indexes • Triggers</span>
+          </div>
+          <div class="arch-side side-left">
+            <strong>Security</strong>
+            <span>Authentication<br>Audit trail<br>Permissions</span>
+          </div>
+          <div class="arch-side side-right">
+            <strong>Documents</strong>
+            <span>Invoices<br>Executive reports<br>Receipts</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section workflow-section" id="workflow">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow"><span></span> Operational workflow</p>
+          <h2>Follow one rental from start to finish.</h2>
+        </div>
+
+        <div class="workflow">
+          <div class="workflow-line"></div>
+
+          <article class="workflow-step reveal">
+            <span class="step-no">01</span>
+            <h3>Customer</h3>
+            <p>Verify identity, license, age, eligibility, and account status.</p>
+          </article>
+
+          <article class="workflow-step reveal">
+            <span class="step-no">02</span>
+            <h3>Vehicle</h3>
+            <p>Check availability, compliance, mileage, fuel, and maintenance status.</p>
+          </article>
+
+          <article class="workflow-step reveal">
+            <span class="step-no">03</span>
+            <h3>Booking</h3>
+            <p>Run the overlap check, calculate the quote, reserve the asset, and create the reference.</p>
+          </article>
+
+          <article class="workflow-step reveal">
+            <span class="step-no">04</span>
+            <h3>Checkout</h3>
+            <p>Capture condition, odometer, fuel, payment, and security deposit.</p>
+          </article>
+
+          <article class="workflow-step reveal">
+            <span class="step-no">05</span>
+            <h3>Return</h3>
+            <p>Measure lateness, fuel difference, damage, and final vehicle condition.</p>
+          </article>
+
+          <article class="workflow-step reveal">
+            <span class="step-no">06</span>
+            <h3>Settlement</h3>
+            <p>Calculate deductions/refunds, update the ledger, and generate the receipt.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section logic-section">
+        <div class="logic-card reveal">
+          <div class="logic-top">
+            <div>
+              <p class="eyebrow"><span></span> Business logic</p>
+              <h2>Rules are calculated, not guessed.</h2>
+            </div>
+            <span class="logic-badge">TRANSACTION-SAFE</span>
+          </div>
+
+          <div class="formula-grid">
+            <div class="formula">
+              <small>Rental duration</small>
+              <code>max(1, ceil((end - start) / 86400))</code>
+            </div>
+            <div class="formula">
+              <small>Base cost</small>
+              <code>days × category rate × seasonal multiplier</code>
+            </div>
+            <div class="formula">
+              <small>Deposit refund</small>
+              <code>deposit - damage - late fines</code>
+            </div>
+            <div class="formula">
+              <small>Allocation safety</small>
+              <code>NOT(end &lt; requested_start OR start &gt; requested_end)</code>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section stack-section" id="tech">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span></span> Technology stack</p>
+          <h2>Built around dependable, understandable technologies.</h2>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-card reveal"><strong>Python</strong><span>Core application language</span><b>3.10+</b></div>
+          <div class="stack-card reveal"><strong>Tkinter</strong><span>Native desktop interface</span><b>ttk</b></div>
+          <div class="stack-card reveal"><strong>SQLite</strong><span>Embedded transactional database</span><b>FK + triggers</b></div>
+          <div class="stack-card reveal"><strong>ReportLab</strong><span>Professional document generation</span><b>PDF</b></div>
+          <div class="stack-card reveal"><strong>tkcalendar</strong><span>Date selection & validation</span><b>DateEntry</b></div>
+          <div class="stack-card reveal"><strong>HTML5 / CSS3 / JS</strong><span>This project showcase</span><b>GitHub Pages</b></div>
+        </div>
+      </section>
+
+      <section class="section security-section">
+        <div class="security-panel reveal">
+          <div class="security-copy">
+            <p class="eyebrow"><span></span> Security & governance</p>
+            <h2>Operational controls belong in the product.</h2>
+            <p>
+              The project includes role-based login, password hashing, audit-oriented architecture,
+              transaction rollback, foreign-key enforcement, business validation, backup utilities,
+              and controlled financial workflows.
+            </p>
+          </div>
+
+          <div class="security-list">
+            <div><span>01</span><strong>Role access</strong><small>CEO • Manager • Accountant • Employee • Maintenance</small></div>
+            <div><span>02</span><strong>Credential security</strong><small>Salted password hashing and controlled authentication</small></div>
+            <div><span>03</span><strong>Data integrity</strong><small>Foreign keys, indexes, triggers, rollback-safe writes</small></div>
+            <div><span>04</span><strong>Business validation</strong><small>Age, license, allocation, mileage, payment and deposit checks</small></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section github-section" id="github">
+        <div class="github-card reveal">
+          <div>
+            <p class="eyebrow"><span></span> GitHub / Portfolio</p>
+            <h2>Ready to turn the project into a public engineering case study.</h2>
+            <p>
+              Put the desktop application in the repository, keep this showcase as the GitHub Pages site,
+              and link the repository, screenshots, release builds, architecture notes, and demo PDF from here.
+            </p>
+          </div>
+          <div class="github-actions">
+            <button class="button primary" id="copyRepo" type="button">Copy repo checklist</button>
+            <a class="button secondary" href="#top">Back to top ↑</a>
+          </div>
+          <pre id="repoChecklist" class="repo-checklist" aria-hidden="true">README.md
+LICENSE
+requirements.txt
+main.py
+config.py
+database/
+models/
+views/
+utils/
+tools/
+docs/
+screenshots/
+releases/</pre>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>CAPITAL RIDE</strong>
+        <span>Fleet Management System</span>
+      </div>
+      <p>Built as an end-to-end software engineering project.</p>
+      <span class="footer-year" id="footerYear"></span>
+    </footer>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
