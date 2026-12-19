@@ -1,12 +1,31 @@
-# Capital Ride — Fleet Management Interface Showcase
+# Capital Ride — Fleet Management Project Case Study
 
-This repository contains the **static website and interactive frontend showcase** for the Capital Ride fleet-management concept.
+Capital Ride is a desktop fleet-management project by TechValorPK. The project is organised around the operational needs of a vehicle rental business, connecting fleet records, customers, rentals, finance, maintenance, and management reporting.
 
-It is not the operational desktop fleet application or a live fleet-management service. The interface illustrates proposed workflows and product architecture; it does not connect to a production database or manage real vehicles, customers, bookings, or payments.
+**Project showcase:** https://github.com/xai-bjr/Fleet-Manger
 
-## Preview locally
+## Important repository distinction
 
-```bash
+This repository publishes the **portfolio and project case-study website**. It does not currently contain the desktop application's Python source code, its database implementation, automated test suite, setup requirements, or a verified installer.
+
+The website records the project's business domains, workflow design, and intended architecture. Those descriptions explain the project direction; the presentation page alone does not allow an independent code review or prove the state of a runnable release.
+
+## Project scope documented on the page
+
+The project case study describes six connected business areas:
+
+1. **Fleet and inventory** — vehicle records, status, pricing, mileage, fuel, location, insurance, and registration.
+2. **Customers and drivers** — customer profiles, driver eligibility, licence checks, notes, and rental history.
+3. **Bookings and rentals** — booking schedules, availability checks, pricing, rental checkout, and returns.
+4. **Finance and deposits** — charges, deposits, refunds, expenses, and revenue summaries.
+5. **Maintenance and incidents** — service reminders, work orders, parts, labour, downtime, and condition checks.
+6. **Executive reporting** — management summaries, exports, audit-oriented views, and PDF report design.
+
+These are the scope areas documented by the project presentation. Verify each feature against application source and tests before relying on it operationally.
+
+## Preview the showcase locally
+
+```powershell
 git clone https://github.com/xai-bjr/Fleet-Manger.git
 cd Fleet-Manger
 python -m http.server 8000
@@ -14,17 +33,20 @@ python -m http.server 8000
 
 Open http://localhost:8000 in a browser.
 
-## Technology
+The page uses HTML, CSS, JavaScript modules, and Three.js from a CDN. An internet connection is needed for CDN-hosted assets.
 
-- HTML5 and CSS
-- JavaScript ES modules
-- Three.js loaded from a CDN
-- Responsive frontend showcase
+## Publishing the application
 
-## GitHub Pages
+Before presenting Capital Ride as a downloadable or independently verifiable software release, publish the actual application source and include:
 
-This repository is already structured as a project website. To publish it, open **Settings → Pages**, choose **Deploy from a branch**, then select `main` and `/(root)`.
+- Installation and dependency instructions
+- Database schema and migration/setup steps
+- Automated tests and test results
+- Screenshots or a recorded demonstration
+- Sample data only (never real customer or financial data)
+- Release notes and verified build artifacts
 
-## Status
+## Contact
 
-Concept / interface showcase. Treat all workflows as illustrative until a separate application backend and release are published.
+- Email: bjr.xai@gmail.com
+- GitHub: https://github.com/xai-bjr
