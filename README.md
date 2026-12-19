@@ -1,34 +1,30 @@
-# Capital Ride — Project Showcase
+# Capital Ride — Fleet Management Interface Showcase
 
-This is the static GitHub Pages portfolio website for the Capital Ride Fleet Management System.
+This repository contains the **static website and interactive frontend showcase** for the Capital Ride fleet-management concept.
 
-## Local preview
+It is not the operational desktop fleet application or a live fleet-management service. The interface illustrates proposed workflows and product architecture; it does not connect to a production database or manage real vehicles, customers, bookings, or payments.
 
-Because the page uses JavaScript ES modules and Three.js from a CDN, serve it over HTTP instead of opening the HTML file directly.
-
-Python:
+## Preview locally
 
 ```bash
+git clone https://github.com/xai-bjr/Fleet-Manger.git
+cd Fleet-Manger
 python -m http.server 8000
 ```
 
-Then open:
+Open http://localhost:8000 in a browser.
 
-```text
-http://localhost:8000
-```
+## Technology
+
+- HTML5 and CSS
+- JavaScript ES modules
+- Three.js loaded from a CDN
+- Responsive frontend showcase
 
 ## GitHub Pages
 
-1. Create a public GitHub repository, e.g. `capital-ride-fleet-manager`.
-2. Upload `index.html`, `styles.css`, `script.js`, and `assets/`.
-3. In GitHub: Settings → Pages.
-4. Set the source to the `main` branch and `/root`.
-5. Save.
-6. GitHub will publish the page.
+This repository is already structured as a project website. To publish it, open **Settings → Pages**, choose **Deploy from a branch**, then select `main` and `/(root)`.
 
-## Notes
+## Status
 
-- The 3D vehicle is generated procedurally with Three.js; there are no copyrighted vehicle model files in this showcase.
-- The site is static and does not expose the desktop application's database or credentials.
-- Keep the actual Python desktop application source in the repository's project folders, not inside the public site's runtime JavaScript.
+Concept / interface showcase. Treat all workflows as illustrative until a separate application backend and release are published.
