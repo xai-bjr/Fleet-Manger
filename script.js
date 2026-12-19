@@ -239,19 +239,22 @@ document.querySelectorAll(".count").forEach((el) => {
 
 document.querySelector("#footerYear").textContent = new Date().getFullYear();
 
+// The legacy checklist control was removed from the page. Keep this
+// optional so the showcase does not throw when that control is absent.
 const checklist = document.querySelector("#repoChecklist");
-document.querySelector("#copyRepo").addEventListener("click", async (event) => {
-  const text = checklist.textContent.trim();
-
-  try {
-    await navigator.clipboard.writeText(text);
-    event.currentTarget.textContent = "Copied ✓";
-    checklist.classList.add("show");
-
-    setTimeout(() => {
-      event.currentTarget.textContent = "Copy repo checklist";
-    }, 1800);
-  } catch {
-    checklist.classList.toggle("show");
-  }
-});
+const copyRepoButton = document.querySelector("#copyRepo");
+if (copyRepoButton && checklist) {
+  copyRepoButton.addEventListener("click", async (event) => {
+    const text = checklist.textContent.trim();
+    try {
+      await navigator.clipboard.writeText(text);
+      event.currentTarget.textContent = "Copied ✓";
+      checklist.classList.add("show");
+      window.setTimeout(() => {
+        event.currentTarget.textContent = "Copy repo checklist";
+      }, 1800);
+    } catch {
+      checklist.classList.toggle("show");
+    }
+  });
+}
